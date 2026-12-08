@@ -33,7 +33,7 @@
     "@angular/compiler-cli": "^22.0.0",
     "@angular/language-service": "^22.0.0",
     "@eslint/js": "^10.0.0",
-    "@playwright/test": "^1.58.2",
+    "@playwright/test": "^1.65.1",
     "@types/jasmine": "~7.0.0",
     "@types/jasminewd2": "~2.0.13",
     "@types/node": "^25.3.0",
