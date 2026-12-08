@@ -20,7 +20,7 @@ jobs:
     - name: Install dependencies
       run: npm ci
     - name: Setup project
-      uses: bpmn-io/actions/setup@eb6bc0e297d80fa1c7c7404315175df600e43672 # latest
+      uses: bpmn-io/actions/setup@e0bdf041a43452c080ceb29d7407e672a4541087 # latest
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps chromium
       working-directory: ./bpmn-js-app
