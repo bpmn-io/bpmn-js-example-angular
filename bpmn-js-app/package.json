@@ -19,7 +19,6 @@
     "@angular/platform-browser": "^22.3.0",
     "@angular/platform-browser-dynamic": "^22.3.0",
     "@angular/router": "^22.3.0",
-    "angular-eslint": "^22.0.0",
     "bpmn-js": "^18.33.1",
     "core-js": "^3.51.0",
     "rxjs": "~7.8.2",
@@ -28,7 +27,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^22.3.0",
-    "@angular-eslint/builder": "22.0.0",
+    "@angular-eslint/builder": "22.8.0",
     "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^22.3.0",
     "@angular/language-service": "^22.3.0",
@@ -37,8 +36,8 @@
     "@types/jasmine": "~7.0.0",
     "@types/jasminewd2": "~2.0.13",
     "@types/node": "^25.3.0",
-    "angular-eslint": "22.0.0",
-    "eslint": "^10.0.0",
+    "angular-eslint": "22.8.0",
+    "eslint": "^10.16.0",
     "jasmine-core": "~7.0.0",
     "jasmine-spec-reporter": "^7.0.0",
     "karma": "^6.4.4",
@@ -49,7 +48,7 @@
     "puppeteer": "^25.0.0",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.0",
-    "typescript-eslint": "^8.56.0",
+    "typescript-eslint": "^8.74.0",
     "webpack-dev-server": "^6.0.0"
   }
 }
