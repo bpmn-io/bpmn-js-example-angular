@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^22.3.0",
-    "@angular-eslint/builder": "22.8.0",
+    "@angular-eslint/builder": "22.9.0",
     "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^22.3.0",
     "@angular/language-service": "^22.3.0",
@@ -36,7 +36,7 @@
     "@types/jasmine": "~7.0.0",
     "@types/jasminewd2": "~2.0.13",
     "@types/node": "^24.19.4",
-    "angular-eslint": "22.8.0",
+    "angular-eslint": "22.9.0",
     "eslint": "^10.16.0",
     "jasmine-core": "~7.1.0",
     "jasmine-spec-reporter": "^7.0.0",
